@@ -1,0 +1,6 @@
+services:
+  mirotalk-p2p:
+    image: mirotalk/p2p:latest
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai

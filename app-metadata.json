@@ -1,0 +1,12 @@
+{
+  "name": "MiroTalk P2P",
+  "source": "https://p2p.mirotalk.com",
+  "docker_image": "mirotalk/p2p:latest",
+  "version": "latest",
+  "repository": "https://github.com/waskevin/tnas-app-mirotalk-p2p",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "submission_status": "not_submitted"
+}
