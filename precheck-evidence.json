@@ -1,0 +1,14 @@
+{
+  "number": 48,
+  "name": "MiroTalk P2P",
+  "dual_arch": true,
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "evidence": "http_screenshot",
+  "screenshot_path": "precheck-screenshots/mirotalk-p2p/x86_64/run.png",
+  "precheck_status": "http_ok",
+  "runtime_note": "x86_64 runtime probe used JWT_KEY and returned HTTP 200 on port 40660; MiroTalk P2P landing page screenshot captured",
+  "submission_status": "not_submitted"
+}
