@@ -1,6 +1,13 @@
 services:
-  mirotalk-p2p:
-    image: mirotalk/p2p:latest
+  mirotalk:
+    image: mirotalk/p2p@sha256:112cea9cd1b85d09031179c2049d60bcb20835560d7ee38fdfe754d1f2844f1e
+    user: "1000:1000"
+    init: true
     restart: unless-stopped
-    environment:
-      TZ: Asia/Shanghai
+    stop_grace_period: 15s
+    env_file:
+      - ./config/mirotalk.env
+    ports:
+      - "10048:3000"
+    volumes:
+      - ./config/mirotalk.env:/src/.env:ro
